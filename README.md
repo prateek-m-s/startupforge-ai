@@ -102,3 +102,10 @@ Add verifiable web research and citations, evidence grading, scenario modelling,
 
 ### Agent Execution Trace
 ![Execution Trace](assets/execution.png)
+
+
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://startupforge-ai-lab.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-Multi_Agent-8A2BE2?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-AI_Inference-F55036?style=for-the-badge)
