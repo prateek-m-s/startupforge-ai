@@ -88,3 +88,17 @@ python -m compileall -q app.py startupforge
 ## Next steps
 
 Add verifiable web research and citations, evidence grading, scenario modelling, persistent history and benchmark datasets for evaluating output quality.
+
+## Application Preview
+
+### Interactive Dashboard
+![Dashboard](assets/dashboard.png)
+
+### Startup Evaluation
+![Evaluation](assets/evaluation.png)
+
+### Multi-Agent Analysis
+![Agent Reports](assets/agents.png)
+
+### Agent Execution Trace
+![Execution Trace](assets/execution.png)
